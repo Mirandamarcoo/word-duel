@@ -23,3 +23,14 @@ Requires Python 3.9+ and a terminal at least 80×24.
 | 9      | 18     |
 
 High scores are saved to `scores.json`.
+
+## Controls
+
+| Key | Action |
+|-----|--------|
+| Letters | Type your word |
+| Enter | Submit word |
+| Backspace | Delete last letter |
+| ESC | Quit game early |
+
+After the game ends: **R** to play again, **Q** to quit.
